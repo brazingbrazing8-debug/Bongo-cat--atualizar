@@ -1,8 +1,8 @@
 {
-  "versionCode": 1106,
+  "versionCode": 1112,
   "versionName": "2.0",
   "apkUrl": "https://github.com/brazingbrazing8-debug/Bongo-cat--atualizar/releases/download/V2.0/app-debug.apk",
-  "sha256": "94cfb2f04de60831831d1ff3d7f4fe4f6a87cca1f7c53c96a9c032c88cbb25c5"
+  "sha256": ""
   "notes": "novidades: um novo overlay com teclado e mouse",
   "revoked": ["HJWQ-PQ44-YQNP-JP7E", "6P32-B3LD-L3K4-YLN7"]
 }
